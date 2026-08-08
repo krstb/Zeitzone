@@ -149,6 +149,7 @@
     'banjul': 'Africa/Banjul',
     'barcelona': 'Europe/Madrid',
     'basseterre': 'America/St_Kitts',
+    'bayern': 'Europe/Berlin',
     'beirut': 'Asia/Beirut',
     'belgrad': 'Europe/Belgrade',
     'belmopan': 'America/Belize',
@@ -247,6 +248,7 @@
     'kopenhagen': 'Europe/Copenhagen',
     'kourou': 'America/Cayenne',
     'krakau': 'Europe/Warsaw',
+    'kreta': 'Europe/Athens',
     'kuala lumpur': 'Asia/Kuala_Lumpur',
     'kuwait stadt': 'Asia/Kuwait',
     'kyoto': 'Asia/Tokyo',
@@ -452,7 +454,6 @@
     'ecuador': 'America/Guayaquil',
     'el salvador': 'America/El_Salvador',
     'elfenbeinküste': 'Africa/Abidjan',
-    'ecuador': 'America/Guayaquil'
     'eritrea': 'Africa/Asmara',
     'estland': 'Europe/Tallinn',
     'eswatini': 'Africa/Mbabane',
@@ -531,7 +532,7 @@
     'mikronesien': 'Pacific/Pohnpei',
     'moldau': 'Europe/Chisinau',
     'monaco': 'Europe/Monaco',
-    'mongolei': 'Asia/Ulaanbaatar'
+    'mongolei': 'Asia/Ulaanbaatar',
     'montenegro': 'Europe/Podgorica',
     'mosambik': 'Africa/Maputo',
     'myanmar': 'Asia/Yangon',
@@ -648,6 +649,7 @@
     'utc-12': 'Etc/GMT+12',
     'utc-13': 'Etc/GMT+13',
     'utc-14': 'Etc/GMT+14',
+
     'utc+01': 'Etc/GMT-1',
     'utc+02': 'Etc/GMT-2',
     'utc+03': 'Etc/GMT-3',
@@ -673,12 +675,12 @@
          ];
     const specialTimezones = [
         { name: 'Astrozeit (Stadtb.)', timezone: 'astro' },
-		{ name: 'MEZ', timezone: 'MEZ' },
+  { name: 'MEZ', timezone: 'MEZ' },
         { name: 'MESZ', timezone: 'MESZ' },
-		{ name: 'UTC / GMT', timezone: 'Etc/UTC' },
+  { name: 'UTC / GMT', timezone: 'Etc/UTC' },
         { name: 'Wahre Ort-z. (Stadtb.)', timezone: 'wot' },
-		{ name: 'Marszeit', timezone: 'mars' },
-	];
+  { name: 'Marszeit', timezone: 'mars' },
+  ];
     
     geographicTimezones.sort((a, b) => a.name.localeCompare(b.name));
     specialTimezones.sort((a, b) => a.name.localeCompare(b.name));
@@ -860,7 +862,7 @@
     function getUTCOffsetString(timezone) {
       if (timezone === 'MEZ') return '(UTC+1)';
       if (timezone === 'MESZ') return '(UTC+2)';
-	  if (timezone === 'mars') return '(MTC)';
+   if (timezone === 'mars') return '(MTC)';
       if (timezone === 'wot') return '<br>(Wahre Ortszeit)';
       if (timezone === 'astro') return '(GMST)';
       // Dynamische Abfrage für alle IANA-Zonen
